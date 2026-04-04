@@ -776,7 +776,7 @@ const ContactCTA = () => {
                     <div className="text-xs text-slate-500 uppercase font-bold tracking-widest mb-1">
                       Telepon
                     </div>
-                    <div className="font-medium">+62 (21) 555-0123</div>
+                    <div className="font-medium">(021) 2286 6995</div>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">

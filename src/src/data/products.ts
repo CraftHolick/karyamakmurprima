@@ -9,7 +9,7 @@ export const products: Product[] = [
     originalPrice: 600,
     image: "/Image/Products/Rubber-Conveyor-Belt.png",
     images: [
-      "/Image/Products/Wilden-Pump-AODD.png",
+      "/Image/Products/Rubber-Conveyor-Belt.png",
       "/Image/Products/ProFloShiftSeries.png",
     ],
     description:
@@ -34,7 +34,7 @@ export const products: Product[] = [
     originalPrice: 1000,
     image: "/Image/Products/Steelcord-Conveyor-Belt.png",
     images: [
-      "/Image/Products/Wilden-Pump-AODD.png",
+      "/Image/Products/Steelcord-Conveyor-Belt.png",
       "/Image/Products/ProFloShiftSeries.png",
     ],
     description:
@@ -59,7 +59,7 @@ export const products: Product[] = [
     originalPrice: 450,
     image: "/Image/Products/Solid-Woven-Conveyor-Belt.png",
     images: [
-      "/Image/Products/Wilden-Pump-AODD.png",
+      "/Image/Products/Solid-Woven-Conveyor-Belt.png",
       "/Image/Products/ProFloShiftSeries.png",
     ],
     description:
@@ -157,7 +157,7 @@ T20 — 102 mm (4")`,
     originalPrice: 700,
     image: "/Image/Products/Motive.png",
     images: [
-      "/Image/Products/Wilden-Pump-AODD.png",
+      "/Image/Products/Motive.png",
       "/Image/Products/ProFloShiftSeries.png",
     ],
     description:
@@ -183,7 +183,7 @@ T20 — 102 mm (4")`,
     originalPrice: 400,
     image: "/Image/Products/Welth.png",
     images: [
-      "/Image/Products/Wilden-Pump-AODD.png",
+      "/Image/Products/Welth.png",
       "/Image/Products/ProFloShiftSeries.png",
     ],
     description:
