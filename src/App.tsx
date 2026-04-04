@@ -40,6 +40,7 @@ import { services } from "./src/data/services";
 import { products as allProducts } from "./src/data/products";
 import { blogPosts } from "./src/data/blog";
 import Quotation from "./src/pages/Quotation";
+import PortfolioPage from "./src/pages/Portofolio";
 
 // --- Components ---
 const ScrollToTop = () => {
@@ -82,11 +83,13 @@ const Navbar = () => {
       >
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <img
-              src={logoKmp}
-              alt="Logo"
-              className="h-30 w-auto object-contain"
-            />
+            <Link to="/">
+              <img
+                src={logoKmp}
+                alt="Logo"
+                className="h-30 w-auto object-contain cursor-pointer"
+              />
+            </Link>
           </div>
 
           <div className="hidden md:flex items-center gap-8">
@@ -594,24 +597,6 @@ const Projects = () => {
       image:
         "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=600",
     },
-    {
-      client: "Indofood",
-      project: "HVAC System Maintenance",
-      image:
-        "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=600",
-    },
-    {
-      client: "Mayora",
-      project: "Boiler Installation",
-      image:
-        "https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&q=80&w=600",
-    },
-    {
-      client: "Unilever",
-      project: "Plumbing Infrastructure",
-      image:
-        "https://images.unsplash.com/photo-1581094288338-2314dddb7ecc?auto=format&fit=crop&q=80&w=600",
-    },
   ];
 
   return (
@@ -627,47 +612,45 @@ const Projects = () => {
             </div>
             <h2 className="text-4xl font-bold">Proyek & Klien Terpercaya</h2>
           </div>
-          <p className="text-slate-400 max-w-md">
-            Kepercayaan dari pemimpin industri adalah bukti nyata kualitas dan
-            dedikasi tim kami dalam setiap pengerjaan.
-          </p>
+          <div className="flex flex-col items-start md:items-end gap-4">
+            <p className="text-slate-400 max-w-md text-sm md:text-right">
+              Kepercayaan dari pemimpin industri adalah bukti nyata kualitas dan
+              dedikasi tim kami dalam setiap pengerjaan.
+            </p>
+            <Link
+              to="/portfolio"
+              className="text-brand-lavender font-bold flex items-center gap-2 hover:text-white transition-colors"
+            >
+              Lihat Semua Portofolio <ArrowUpRight size={20} />
+            </Link>
+          </div>
         </div>
 
-        <div className="relative">
-          <motion.div
-            drag="x"
-            dragConstraints={{ right: 0, left: -1200 }}
-            className="flex gap-8 cursor-grab active:cursor-grabbing"
-          >
-            {projects.map((project, i) => (
-              <motion.div
-                key={i}
-                className="min-w-[350px] md:min-w-[400px] group relative h-[450px] overflow-hidden rounded-2xl shrink-0"
-              >
-                <img
-                  src={project.image}
-                  alt={project.client}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                  referrerPolicy="no-referrer"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-industrial-black via-industrial-black/20 to-transparent opacity-80" />
-                <div className="absolute bottom-0 left-0 right-0 p-8">
-                  <div className="text-brand-lavender text-xs font-bold uppercase tracking-widest mb-2">
-                    {project.client}
-                  </div>
-                  <h4 className="text-2xl font-bold mb-4">{project.project}</h4>
-                  <button className="w-10 h-10 rounded-full bg-white text-industrial-black flex items-center justify-center translate-y-10 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
-                    <ArrowUpRight size={20} />
-                  </button>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {projects.map((project, i) => (
+            <motion.div
+              key={i}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ delay: i * 0.1 }}
+              viewport={{ once: true }}
+              className="group relative h-[450px] overflow-hidden rounded-2xl shadow-2xl"
+            >
+              <img
+                src={project.image}
+                alt={project.client}
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                referrerPolicy="no-referrer"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-industrial-black via-industrial-black/20 to-transparent opacity-80" />
+              <div className="absolute bottom-0 left-0 right-0 p-8">
+                <div className="text-brand-lavender text-xs font-bold uppercase tracking-widest mb-2">
+                  {project.client}
                 </div>
-              </motion.div>
-            ))}
-          </motion.div>
-
-          <div className="mt-12 flex items-center gap-4 text-xs text-slate-500 font-bold uppercase tracking-widest">
-            <div className="w-12 h-[1px] bg-slate-700" />
-            Geser untuk melihat lebih banyak proyek
-          </div>
+                <h4 className="text-2xl font-bold mb-4">{project.project}</h4>
+              </div>
+            </motion.div>
+          ))}
         </div>
       </div>
     </section>
@@ -803,7 +786,9 @@ const ContactCTA = () => {
                       Kantor
                     </div>
                     <div className="font-medium">
-                      Kawasan Industri Jababeka, Cikarang, Bekasi, Jawa Barat
+                      Ruko Duren Sawit Center No. 8D, Jl. Duren Sawit Raya, RT.
+                      007, RW. 010, Kel. Klender Kec. Duren Sawit, Jakarta
+                      Timur, 13470 DKI Jakarta
                     </div>
                   </div>
                 </div>
@@ -1071,6 +1056,7 @@ export default function App() {
           <Route path="/blog" element={<BlogList />} />
           <Route path="/blog/:id" element={<BlogDetail />} />
           <Route path="/quotation" element={<Quotation />} />
+          <Route path="/portfolio" element={<PortfolioPage />} />
         </Routes>
 
         <Footer />

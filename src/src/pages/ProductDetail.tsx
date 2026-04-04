@@ -64,11 +64,22 @@ const ProductDetail = () => {
     );
   }
 
-  const whatsappNumber = "628123456789"; // Replace with real number
+  const whatsappNumber = "6287775566027"; // Replace with real number
   const whatsappMessage = encodeURIComponent(
     `Halo PT Karya Makmur Prima, saya tertarik dengan produk: ${product.name}. Mohon informasi lebih lanjut.`,
   );
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+
+  const galleryImages = product.images?.length
+    ? product.images
+    : [product.image];
+  const [selectedImage, setSelectedImage] = useState(galleryImages[0]);
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    const imgs = product.images?.length ? product.images : [product.image];
+    setSelectedImage(imgs[0]);
+  }, [id]);
 
   return (
     <div className="pt-24 pb-24 bg-white">
@@ -105,7 +116,7 @@ const ProductDetail = () => {
               className="relative aspect-square rounded-3xl overflow-hidden bg-slate-50 border border-slate-100"
             >
               <img
-                src={product.image}
+                src={selectedImage}
                 alt={product.name}
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
@@ -115,21 +126,22 @@ const ProductDetail = () => {
                 {product.stock}
               </div>
             </motion.div>
-            <div className="grid grid-cols-4 gap-4">
-              {[...Array(4)].map((_, i) => (
+            <div className="grid grid-cols-2 gap-4 max-w-[220px]">
+              {galleryImages.slice(0, 2).map((img, i) => (
                 <div
                   key={i}
+                  onClick={() => setSelectedImage(img)}
                   className={cn(
                     "aspect-square rounded-xl overflow-hidden bg-slate-50 border-2 transition-all cursor-pointer",
-                    i === 0
+                    selectedImage === img
                       ? "border-brand-blue"
                       : "border-transparent hover:border-slate-200",
                   )}
                 >
                   <img
-                    src={product.image}
+                    src={img}
                     alt={`${product.name} view ${i + 1}`}
-                    className="w-full h-full object-cover opacity-60 hover:opacity-100 transition-opacity"
+                    className="w-full h-full object-cover opacity-70 hover:opacity-100 transition-opacity"
                     referrerPolicy="no-referrer"
                   />
                 </div>
@@ -179,7 +191,7 @@ const ProductDetail = () => {
               )}
             </div>
 
-            <p className="text-slate-600 mb-10 leading-relaxed text-lg">
+            <p className="text-slate-600 leading-8 text-sm md:text-base whitespace-pre-line">
               {product.description}
             </p>
 
@@ -323,7 +335,9 @@ const ProductDetail = () => {
                             <td className="p-6 font-bold text-industrial-black bg-slate-100/50 w-1/3">
                               {key}
                             </td>
-                            <td className="p-6 text-slate-600">{value}</td>
+                            <td className="p-6 text-slate-600 whitespace-pre-line">
+                              {value}
+                            </td>
                           </tr>
                         ))}
                     </tbody>

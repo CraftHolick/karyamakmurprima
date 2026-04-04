@@ -24,6 +24,8 @@ export interface Product {
   stock: "In Stock" | "Out of Stock";
   tags?: string[];
   colors?: string[];
+  images?: string[];
+  brandLogo?: string;
 }
 
 export interface BlogPost {

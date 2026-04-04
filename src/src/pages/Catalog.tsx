@@ -120,30 +120,6 @@ const Catalog = () => {
                 </div>
               </div>
 
-              {/* Price Range */}
-              <div>
-                <h3 className="text-sm font-bold uppercase tracking-widest text-slate-400 mb-4">
-                  Price Range
-                </h3>
-                <div className="space-y-4">
-                  <input
-                    type="range"
-                    min="0"
-                    max="2000"
-                    step="50"
-                    value={priceRange[1]}
-                    onChange={(e) =>
-                      setPriceRange([priceRange[0], parseInt(e.target.value)])
-                    }
-                    className="w-full h-2 bg-slate-100 rounded-lg appearance-none cursor-pointer accent-brand-blue"
-                  />
-                  <div className="flex items-center justify-between text-sm font-bold">
-                    <span>$0</span>
-                    <span className="text-brand-blue">${priceRange[1]}</span>
-                  </div>
-                </div>
-              </div>
-
               {/* Reset */}
               <button
                 onClick={() => {
@@ -320,12 +296,13 @@ const Catalog = () => {
                           className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                           referrerPolicy="no-referrer"
                         />
-                        {product.originalPrice && (
-                          <div className="absolute top-4 left-4 bg-brand-blue text-white text-[10px] font-bold px-2 py-1 rounded">
-                            {Math.round(
-                              (1 - product.price / product.originalPrice) * 100,
-                            )}
-                            % OFF
+                        {product.brandLogo && (
+                          <div className="absolute top-3 left-3 z-10 bg-white rounded-md px-2 py-1">
+                            <img
+                              src={product.brandLogo}
+                              alt={`${product.name} brand`}
+                              className="h-15 w-auto object-contain"
+                            />
                           </div>
                         )}
                       </div>
@@ -353,19 +330,6 @@ const Catalog = () => {
                               }
                             />
                           ))}
-                          <span className="text-[10px] text-slate-400 font-bold ml-1">
-                            {product.rating}
-                          </span>
-                        </div>
-                        <div className="flex items-center gap-3">
-                          <span className="text-lg font-bold">
-                            ${product.price}
-                          </span>
-                          {product.originalPrice && (
-                            <span className="text-sm text-slate-400 line-through">
-                              ${product.originalPrice}
-                            </span>
-                          )}
                         </div>
                       </div>
                     </Link>
