@@ -17,7 +17,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Bagi industri yang membutuhkan pergerakan material secara terus-menerus, penggunaan roller conveyor atau rubber conveyor belt sering menjadi pilihan karena mampu menyesuaikan berbagai jenis aplikasi. Sistem yang tepat akan membantu proses produksi berjalan lebih stabil dan efisien.</p>
 
-<h3>Jenis conveyor belt yang umum digunakan</h3>
+<h2>Jenis conveyor belt yang umum digunakan</h2>
 <p>Setiap jenis conveyor memiliki fungsi yang berbeda. Berikut beberapa jenis yang sering digunakan di industri:</p>
 
 <h3>1. Rubber Conveyor Belt</h3>
@@ -31,7 +31,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>PT Karya Makmur Prima sendiri menampilkan produk Rubber Conveyor Belt, Steelcord Conveyor Belt, dan Solid Woven Conveyor Belt dalam company profile-nya.</p>
 
-<h3>Faktor penting saat memilih belt conveyor</h3>
+<h2>Faktor penting saat memilih belt conveyor</h2>
 <p>Agar investasi conveyor benar-benar optimal, ada beberapa hal yang perlu diperhatikan:</p>
 
 <h3>1. Karakter material</h3>
@@ -87,12 +87,12 @@ export const blogPosts: BlogPost[] = [
 
 <p>PT Karya Makmur Prima menampilkan produk Wilden Pump AODD dan Blagdon Valve Pump sebagai bagian dari lini produknya.</p>
 
-<h3>Apa itu pompa AODD?</h3>
+<h2>Apa itu pompa AODD?</h2>
 <p>Pompa AODD adalah pompa yang bekerja menggunakan tekanan udara sebagai penggerak utama. Sistem ini menggunakan dua diafragma yang bergerak bolak-balik untuk menghisap dan mendorong cairan. Karena digerakkan oleh udara, pompa ini tidak bergantung pada motor listrik secara langsung di unit pompa, sehingga cocok untuk lingkungan tertentu yang membutuhkan fleksibilitas operasional.</p>
 
 <p>Jenis pompa ini banyak dipakai di industri kimia, makanan dan minuman, pengolahan limbah, manufaktur, hingga general industry yang membutuhkan proses transfer cairan secara aman.</p>
 
-<h3>Keunggulan pompa AODD untuk industri</h3>
+<h2>Keunggulan pompa AODD untuk industri</h2>
 
 <h3>1. Fleksibel untuk berbagai jenis fluida</h3>
 <p>Pompa AODD dapat digunakan untuk memindahkan cairan dengan karakteristik berbeda, termasuk cairan kental, cairan yang mengandung partikel, atau bahan kimia tertentu.</p>
@@ -106,13 +106,13 @@ export const blogPosts: BlogPost[] = [
 <h3>4. Cocok untuk kebutuhan transfer dan dosing tertentu</h3>
 <p>Dalam beberapa aplikasi industri, valve pump atau AODD pump digunakan untuk menjaga aliran fluida tetap efisien dan konsisten.</p>
 
-<h3>Mengapa memilih Wilden Pump?</h3>
+<h2>Mengapa memilih Wilden Pump?</h2>
 <p>Wilden pump dikenal luas sebagai salah satu pilihan pompa AODD untuk kebutuhan industri. Produk ini banyak dicari karena performa, keandalan, dan fleksibilitas aplikasinya. Bagi perusahaan yang membutuhkan pemindahan cairan secara berkelanjutan, penggunaan Wilden pump dapat membantu menjaga stabilitas proses.</p>
 
-<h3>Keunggulan Blagdon Valve Pump</h3>
+<h2>Keunggulan Blagdon Valve Pump</h2>
 <p>Selain Wilden, Blagdon valve pump juga menjadi solusi yang relevan untuk berbagai kebutuhan industri. Tipe ini cocok untuk aplikasi yang membutuhkan efisiensi dan keandalan pada proses pemompaan. Dalam praktiknya, pemilihan antara Wilden dan Blagdon akan bergantung pada jenis fluida, kapasitas, tekanan, serta karakter proses di lapangan.</p>
 
-<h3>Kapan industri membutuhkan pompa AODD?</h3>
+<h2>Kapan industri membutuhkan pompa AODD?</h2>
 <p>Beberapa kondisi yang biasanya membutuhkan pompa industri jenis AODD antara lain:</p>
 <ul>
   <li>transfer cairan kimia</li>
@@ -151,7 +151,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>PT Karya Makmur Prima bergerak di bidang Mechanical, Electrical, Plumbing (MEP), fabrikasi, general supply, maintenance, dan penyediaan suku cadang. Company profile juga menampilkan layanan Mechanical, Electrical, Plumbing, HVAC, Fire System, Fabrication, dan General Supply.</p>
 
-<h3>Mengapa jasa instalasi industri penting?</h3>
+<h2>Mengapa jasa instalasi industri penting?</h2>
 <p>Banyak perusahaan fokus pada pembelian alat, tetapi kurang memberi perhatian pada proses pemasangan dan integrasi sistem. Padahal, instalasi yang tepat sangat berpengaruh pada performa jangka panjang.</p>
 
 <p>Berikut beberapa alasan mengapa jasa instalasi industri sangat penting:</p>
@@ -168,12 +168,12 @@ export const blogPosts: BlogPost[] = [
 <h3>4. Mempermudah maintenance</h3>
 <p>Sistem yang tertata rapi akan lebih mudah diperiksa, dirawat, dan dikembangkan di kemudian hari.</p>
 
-<h3>Peran jasa fabrikasi dalam kebutuhan industri</h3>
+<h2>Peran jasa fabrikasi dalam kebutuhan industri</h2>
 <p>Selain instalasi, jasa fabrikasi juga memegang peranan penting dalam menciptakan solusi yang sesuai dengan kebutuhan lapangan. Tidak semua perusahaan bisa menggunakan sistem standar tanpa modifikasi. Dalam banyak kasus, dibutuhkan penyesuaian struktur, rangka, dudukan mesin, hingga bagian pendukung lainnya agar sistem benar-benar pas dengan layout pabrik.</p>
 
 <p>Karena itu, perusahaan yang menyediakan layanan fabrikasi memiliki nilai tambah lebih besar, karena mampu menghadirkan solusi yang lebih custom dan aplikatif.</p>
 
-<h3>Layanan yang banyak dibutuhkan industri</h3>
+<h2>Layanan yang banyak dibutuhkan industri</h2>
 
 <h3>1. Instalasi conveyor</h3>
 <p>Cocok untuk industri manufaktur, logistik, makanan, dan distribusi yang membutuhkan sistem perpindahan barang otomatis dan efisien.</p>
@@ -200,7 +200,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Contoh proyek tersebut memperlihatkan bahwa kebutuhan industri sering kali tidak berdiri sendiri. Sering kali pengadaan produk harus berjalan beriringan dengan instalasi, penyesuaian teknis, dan dukungan maintenance.</p>
 
-<h3>Memilih partner instalasi dan fabrikasi yang tepat</h3>
+<h2>Memilih partner instalasi dan fabrikasi yang tepat</h2>
 <p>Saat memilih vendor atau partner kerja, perusahaan sebaiknya mempertimbangkan beberapa hal:</p>
 <ul>
   <li>kemampuan teknis tim</li>
