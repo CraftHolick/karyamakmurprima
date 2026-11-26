@@ -296,40 +296,48 @@ const Catalog = () => {
                           className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                           referrerPolicy="no-referrer"
                         />
-                        {product.brandLogo && (
-                          <div className="absolute top-3 left-3 z-10 bg-white rounded-md px-2 py-1">
-                            <img
-                              src={product.brandLogo}
-                              alt={`${product.name} brand`}
-                              className="h-15 w-auto object-contain"
-                            />
-                          </div>
-                        )}
                       </div>
-                      <div className="space-y-2">
+
+                      <div className="space-y-3">
                         <div className="text-[10px] font-bold uppercase tracking-widest text-slate-400">
                           {product.category}
                         </div>
-                        <h3 className="font-bold group-hover:text-brand-blue transition-colors">
-                          {product.name}
-                        </h3>
-                        <div className="flex items-center gap-1 text-yellow-400 mb-2">
-                          {[...Array(5)].map((_, i) => (
-                            <Star
-                              key={i}
-                              size={12}
-                              fill={
-                                i < Math.floor(product.rating)
-                                  ? "currentColor"
-                                  : "none"
-                              }
-                              className={
-                                i < Math.floor(product.rating)
-                                  ? ""
-                                  : "text-slate-200"
-                              }
-                            />
-                          ))}
+
+                        <div className="flex items-start justify-between gap-3">
+                          <div className="flex-1 min-w-0">
+                            <h3 className="font-bold group-hover:text-brand-blue transition-colors">
+                              {product.name}
+                            </h3>
+
+                            <div className="flex items-center gap-1 text-yellow-400 mt-2">
+                              {[...Array(5)].map((_, i) => (
+                                <Star
+                                  key={i}
+                                  size={12}
+                                  fill={
+                                    i < Math.floor(product.rating)
+                                      ? "currentColor"
+                                      : "none"
+                                  }
+                                  className={
+                                    i < Math.floor(product.rating)
+                                      ? ""
+                                      : "text-slate-200"
+                                  }
+                                />
+                              ))}
+                            </div>
+                          </div>
+
+                          {product.brandLogo && (
+                            <div className="shrink-0 -mt-5 bg-white border border-slate-100 rounded-md px-2 py-1">
+                              <img
+                                src={product.brandLogo}
+                                alt={`${product.name} brand`}
+                                className="h-20 w-auto object-contain"
+                              />
+                            </div>
+                          )}
                         </div>
                       </div>
                     </Link>

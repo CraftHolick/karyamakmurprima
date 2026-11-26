@@ -8,10 +8,7 @@ export const products: Product[] = [
     price: 450,
     originalPrice: 600,
     image: "/Image/Products/Rubber-Conveyor-Belt.png",
-    images: [
-      "/Image/Products/Rubber-Conveyor-Belt.png",
-      "/Image/Products/ProFloShiftSeries.png",
-    ],
+    images: ["/Image/Products/Rubber-Conveyor-Belt.png"],
     description:
       "High-quality rubber conveyor belt designed for heavy-duty industrial applications. Provides excellent durability and resistance to wear and tear.",
     rating: 4.8,
@@ -33,10 +30,7 @@ export const products: Product[] = [
     price: 850,
     originalPrice: 1000,
     image: "/Image/Products/Steelcord-Conveyor-Belt.png",
-    images: [
-      "/Image/Products/Steelcord-Conveyor-Belt.png",
-      "/Image/Products/ProFloShiftSeries.png",
-    ],
+    images: ["/Image/Products/Steelcord-Conveyor-Belt.png"],
     description:
       "Steelcord reinforced conveyor belt for long-distance and high-tension material handling. Ideal for mining and large-scale industrial plants.",
     rating: 4.9,
@@ -58,10 +52,7 @@ export const products: Product[] = [
     price: 350,
     originalPrice: 450,
     image: "/Image/Products/Solid-Woven-Conveyor-Belt.png",
-    images: [
-      "/Image/Products/Solid-Woven-Conveyor-Belt.png",
-      "/Image/Products/ProFloShiftSeries.png",
-    ],
+    images: ["/Image/Products/Solid-Woven-Conveyor-Belt.png"],
     description:
       "Flame-resistant solid woven conveyor belt specifically designed for underground mining applications where safety is paramount.",
     rating: 4.7,
@@ -156,10 +147,7 @@ T20 — 102 mm (4")`,
     price: 550,
     originalPrice: 700,
     image: "/Image/Products/Motive.png",
-    images: [
-      "/Image/Products/Motive.png",
-      "/Image/Products/ProFloShiftSeries.png",
-    ],
+    images: ["/Image/Products/Motive.png"],
     description:
       "High-efficiency electric motor coupled with a precision gearbox for optimal power transmission in industrial machinery.",
     rating: 4.8,
@@ -182,10 +170,7 @@ T20 — 102 mm (4")`,
     price: 300,
     originalPrice: 400,
     image: "/Image/Products/Welth.png",
-    images: [
-      "/Image/Products/Welth.png",
-      "/Image/Products/ProFloShiftSeries.png",
-    ],
+    images: ["/Image/Products/Welth.png"],
     description:
       "Pro-Flo® SHIFT Series adalah lini ADS premium Wilden dengan optimasi konsumsi udara tanpa mengurangi flow rate. Hingga 60% penghematan udara dan hingga 34% flow lebih besar dibanding teknologi kompetitor.",
 

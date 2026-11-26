@@ -7,55 +7,43 @@ const Portfolio = () => {
   const projects = [
     {
       client: " Orang Tua Group ",
-      project: "ConveyorUnit&FlexibleConveyor",
-      image: "ConveyorUnit&FlexibleConveyor.png",
+      project: "Conveyor Unit & FlexibleConveyor",
+      image: "/Image/Products/OrangTuaGrup.png",
     },
     {
       client: "Naisho",
       project: "Instalasi Mesin Plastic Injection",
-      image: "InstalasiMesinPlasticInjection.png",
+      image: "/Image/Products/NaishoInstalasiMesin.png",
     },
     {
-      client: "Naisho",
-      project: "Electrical System Upgrade",
-      image:
-        "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=600",
+      client: "PT Dong II",
+      project: "Casting flat belt conveyor",
+      image: "/Image/Products/PTDongConveyorunit.png",
     },
     {
-      client: "Indofood",
-      project: "HVAC System Maintenance",
-      image:
-        "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=600",
+      client: "PT Hasta Adi",
+      project: "inclined belt conveyor",
+      image: "/Image/Products/PTHastaAdiConveyorUnit.png",
     },
     {
-      client: "Mayora",
-      project: "Boiler Installation",
-      image:
-        "https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&q=80&w=600",
+      client: "PT Samudera Indonesia Conveyor Soda",
+      project: "hopper belt conveyor",
+      image: "/Image/Products/SamuderaIndonesia.png",
     },
     {
-      client: "Unilever",
+      client: "Waste For Change",
       project: "Plumbing Infrastructure",
-      image:
-        "https://images.unsplash.com/photo-1581094288338-2314dddb7ecc?auto=format&fit=crop&q=80&w=600",
+      image: "/Image/Products/MezaninePengolahSampah.png",
     },
     {
-      client: "Coca-Cola",
-      project: "Water Treatment Plant",
-      image:
-        "https://images.unsplash.com/photo-1541888946425-d81bb19480c5?auto=format&fit=crop&q=80&w=600",
+      client: "Millan Ceramics",
+      project: "Inspeksi Dust Collector",
+      image: "/Image/Products/InspeksiDustCollector.png",
     },
     {
-      client: "Nestle",
-      project: "Steam Pipeline Fabrication",
-      image:
-        "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&q=80&w=600",
-    },
-    {
-      client: "Astra International",
-      project: "Facility Management System",
-      image:
-        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600",
+      client: "Ihara",
+      project: "Service HVAC",
+      image: "/Image/Products/ServiceHVAC.png",
     },
   ];
 

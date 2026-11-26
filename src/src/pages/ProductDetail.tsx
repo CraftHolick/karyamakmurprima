@@ -180,17 +180,6 @@ const ProductDetail = () => {
               </span>
             </div>
 
-            <div className="flex items-center gap-4 mb-8">
-              <span className="text-3xl font-bold text-industrial-black">
-                ${product.price}
-              </span>
-              {product.originalPrice && (
-                <span className="text-xl text-slate-400 line-through">
-                  ${product.originalPrice}
-                </span>
-              )}
-            </div>
-
             <p className="text-slate-600 leading-8 text-sm md:text-base whitespace-pre-line">
               {product.description}
             </p>
@@ -402,14 +391,6 @@ const ProductDetail = () => {
                 <h3 className="font-bold group-hover:text-brand-blue transition-colors">
                   {p.name}
                 </h3>
-                <div className="flex items-center gap-2 mt-1">
-                  <span className="font-bold">${p.price}</span>
-                  {p.originalPrice && (
-                    <span className="text-xs text-slate-400 line-through">
-                      ${p.originalPrice}
-                    </span>
-                  )}
-                </div>
               </Link>
             ))}
           </div>
